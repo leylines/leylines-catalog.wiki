@@ -38,6 +38,8 @@ grav_error_28.1.img
 
 ## Global Topo
 
+### Convert-Commands
+
 topo_9.1.img
 
 `gmt img2grd topo_9.1.img -R-180/-180/-90/90 -Gtopo_9.1.grd -D -T1 -m1 -S1 -V `
