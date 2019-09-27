@@ -3,7 +3,8 @@
 ## Vertical Gravity Gradient Grid
 
 ### Source
-[topex.ucsd.edu](https://topex.ucsd.edu/grav_outreach/)
+http [topex.ucsd.edu](https://topex.ucsd.edu/grav_outreach/)
+ftp [topex.ucsd.edu](ftp://topex.ucsd.edu/pub/global_grav_1min/)
 
 ### Description
 Our knowledge of the seafloor in large areas of inaccessible ocean come from maps of the Earth's gravity field derived using satellite altimetry. A new version of the global vertical gravity gradient (VGG) map, recently published in the journal 'Science', shows unprecedented detail, helping us map never-before-seen features in many regions.
