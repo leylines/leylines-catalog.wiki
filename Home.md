@@ -36,9 +36,11 @@ grav_error_28.1.img
 
 `gdaldem color-relief grav_error_28.1.tif -co compress=lzw gravitiy.txt -of GTiff grav_error_28.1_colored.tif`
 
+## Global Topo
+
 topo_9.1.img
 
-`gmt img2grd topo_9.1.img -T1 -S1 -V -R-180/-180/-90/90 -m1 -D -Gtopo_9.1.grd`
+`gmt img2grd topo_9.1.img -R-180/-180/-90/90 -Gtopo_9.1.grd -D -T1 -m1 -S1 -V `
 
 `gdal_translate -a_srs EPSG:4326 -co compress=lzw topo_9.1.grd -of GTiff topo_9.1.tif`
 
