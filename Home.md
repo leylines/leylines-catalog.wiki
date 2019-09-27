@@ -10,7 +10,9 @@ Our knowledge of the seafloor in large areas of inaccessible ocean come from map
 
 ### Convert-Commands
 `gmt img2grd grav_28.1.img -R-180/180/-90/90 -Ggrav_28.1.grd -D -T1 -m1 -S1 -V`
+
 `gdal_translate -a_srs EPSG:4326 -co compress=lzw grav_28.1.grd -of GTiff grav_28.1.tif`
+
 `gdaldem color-relief grav_28.1.tif -co compress=lzw gravitiy.txt -of GTiff grav_28.1_colored.tif`
 
 
