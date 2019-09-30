@@ -14,31 +14,19 @@ Our knowledge of the seafloor in large areas of inaccessible ocean come from map
 
 grav_28.1.img
 
-`gmt img2grd grav_28.1.img -R-180/180/-90/90 -Ggrav_28.1.grd -D -T1 -m1 -S1 -V`
-
 `gmt img2grd grav_28.1.img -R-180/180/-90/90 -Ggrav_28.1.grd -D -S1 -T1 -C -M -V`
 
-`gdal_translate -a_srs EPSG:4326 -co compress=lzw grav_28.1.grd -of GTiff grav_28.1.tif`
-
-`gdal_translate -a_srs EPSG:4326 -co compress=CCITTFAX4 -co tiled=yes grav_28.1.grd -of GTiff grav_28.1.tif`
+`gdal_translate -a_srs EPSG:4326 -co compress=lzw grav_28.1.grd -co tiled=yes -of GTiff grav_28.1.tif`
 
 `gdaldem color-relief grav_28.1.tif -co compress=lzw gravitiy.txt -of GTiff grav_28.1_colored.tif`
 
 curv_28.1.img
 
-`gmt img2grd curv_28.1.img -R-180/180/-90/90 -Gcurv_28.1.grd -D -T1 -m1 -S1 -V`
+`gmt img2grd curv_28.1.img -R-180/180/-90/90 -Gcurv_28.1.grd -D -S1 -T1 -C -M -V`
 
-`gdal_translate -a_srs EPSG:4326 -co compress=lzw curv_28.1.grd -of GTiff curv_28.1.tif`
+`gdal_translate -a_srs EPSG:4326 -co compress=lzw curv_28.1.grd -co tiled=yes -of GTiff curv_28.1.tif`
 
 `gdaldem color-relief curv_28.1.tif -co compress=lzw gravitiy.txt -of GTiff curv_28.1_colored.tif`
-
-grav_error_28.1.img
-
-`gmt img2grd grav_error_28.1.img -R-180/180/-90/90 -Ggrav_error_28.1.grd -D -T1 -m1 -S1 -V`
-
-`gdal_translate -a_srs EPSG:4326 -co compress=lzw grav_error_28.1.grd -of GTiff grav_error_28.1.tif`
-
-`gdaldem color-relief grav_error_28.1.tif -co compress=lzw gravitiy.txt -of GTiff grav_error_28.1_colored.tif`
 
 ## Global Topo
 
@@ -46,9 +34,9 @@ grav_error_28.1.img
 
 topo_9.1.img
 
-`gmt img2grd topo_9.1.img -R-180/-180/-90/90 -Gtopo_9.1.grd -D -T1 -m1 -S1 -V `
+`gmt img2grd topo_9.1.img -R-180/-180/-90/90 -Gtopo_9.1.grd -D -S1 -T1 -C -M -V`
 
-`gdal_translate -a_srs EPSG:4326 -co compress=lzw topo_9.1.grd -of GTiff topo_9.1.tif`
+`gdal_translate -a_srs EPSG:4326 -co compress=lzw topo_9.1.grd -co tiled=yes -of GTiff topo_9.1.tif`
 
 `gdaldem color-relief topo_9.1.tif -co compress=lzw gravitiy.txt -of GTiff topo_9.1_colored.tif`
 
