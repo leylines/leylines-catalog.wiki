@@ -14,7 +14,7 @@ Our knowledge of the seafloor in large areas of inaccessible ocean come from map
 
 grav_28.1.img
 
-`gmt img2grd grav_28.1.img -R-180/180/-90/90 -Ggrav_28.1.grd -D -T1 -S1 -V`
+`gmt img2grd grav_28.1.img -Ggrav_28.1.grd -R-180/180/-90/90 -T1 -n+c-4860/9436 -V`
 
 `gdal_translate -a_srs EPSG:4326 -co compress=lzw grav_28.1.grd -co tiled=yes -of GTiff grav_28.1.tif`
 
