@@ -1,0 +1,1 @@
+http [bgi.omp.obs-mip.fr](http://bgi.omp.obs-mip.fr/data-products/Grids-and-models/wgm2012)
