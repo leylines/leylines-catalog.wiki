@@ -1,1 +1,1 @@
-[geomag.colorado.edu](https://geomag.colorado.edu/emag3-ngdc-s-candidate-for-the-world-digital-magnetic-anomaly-map.html)
+http [geomag.colorado.edu](https://geomag.colorado.edu/emag3-ngdc-s-candidate-for-the-world-digital-magnetic-anomaly-map.html)
